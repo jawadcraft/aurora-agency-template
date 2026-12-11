@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Build artefacts (keep the compiled CSS, ignore nothing else)
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

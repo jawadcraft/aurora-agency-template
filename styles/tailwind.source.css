@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Scan every static page for utility classes. */
+@source "../*.html";

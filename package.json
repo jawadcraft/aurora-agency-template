@@ -1,0 +1,14 @@
+{
+  "name": "aurora-strategy-brand",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aurora & Co. - static multipage marketing site for a strategy, brand, and performance agency.",
+  "scripts": {
+    "build:css": "tailwindcss -i ./styles/tailwind.source.css -o ./styles/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./styles/tailwind.source.css -o ./styles/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

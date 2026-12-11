@@ -1,0 +1,17 @@
+/* Self-hosted open-source fonts (SIL Open Font License). */
+
+@font-face {
+    font-family: 'Fraunces';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('../assets/fonts/fraunces-latin-normal-400-700.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400 900;
+    font-display: swap;
+    src: url('../assets/fonts/inter-latin-normal-400-900.woff2') format('woff2');
+}
