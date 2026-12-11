@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://jawadiftikhar-dev.github.io/aurora-agency-website-template/sitemap.xml
+Sitemap: https://jawadiftikhar-dev.github.io/aurora-agency-website/sitemap.xml
