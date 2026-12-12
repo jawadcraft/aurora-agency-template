@@ -519,6 +519,14 @@
         }
     }
 
+    /* — Dashboard metric cards collapse on small screens — */
+
+    @media (max-width: 640px) {
+        .dashboard-metrics {
+            grid-template-columns: 1fr;
+        }
+    }
+
     /* — Reduced Motion — */
 
     @media (prefers-reduced-motion: reduce) {

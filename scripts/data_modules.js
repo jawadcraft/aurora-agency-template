@@ -26,12 +26,15 @@
 
         if (!lenRange || !teamRange) return;
 
-        const fmtPrice = (amount) => `$${Math.round(amount / 1000)}k`;
+        const fmtPrice = (amount) =>
+            amount >= 1000000
+                ? `Rs ${(amount / 1000000).toFixed(1)}M`
+                : `Rs ${Math.round(amount / 1000)}k`;
 
         const recalc = ({ announceResult = false } = {}) => {
             const weeks = Number(lenRange.value);
             const teamSize = Number(teamRange.value);
-            const totalEst = weeks * teamSize * 2900 * AppState.calculator.scopeMult * AppState.calculator.urgMult;
+            const totalEst = weeks * teamSize * 800000 * AppState.calculator.scopeMult * AppState.calculator.urgMult;
 
             lenRange.setAttribute("aria-valuetext", `${weeks} weeks`);
             teamRange.setAttribute("aria-valuetext", `${teamSize} people`);
@@ -41,7 +44,7 @@
             DOM.safeText(priceVal, fmtPrice(totalEst));
 
             if (priceRange) {
-                priceRange.textContent = `USD · Range ${fmtPrice(totalEst * 0.85)} – ${fmtPrice(totalEst * 1.17)}`;
+                priceRange.textContent = `PKR · Range ${fmtPrice(totalEst * 0.85)} – ${fmtPrice(totalEst * 1.17)}`;
             }
 
             DOM.safeText(sumLen, `${weeks} weeks`);
@@ -101,11 +104,11 @@
 
             window.setTimeout(() => {
                 const ctrFloat = (Math.random() * (4.8 - 1.9) + 1.9).toFixed(2);
-                const cacInt = Math.floor(Math.random() * (90 - 30) + 30);
+                const cacInt = Math.floor(Math.random() * (90000 - 30000) + 30000);
                 const pipelineMultiplier = (Math.random() * (3.8 - 1.1) + 1.1).toFixed(1);
 
                 DOM.safeText(dCtr, `${ctrFloat}%`);
-                DOM.safeText(dCac, `-$${cacInt}.00`);
+                DOM.safeText(dCac, `-Rs ${cacInt.toLocaleString("en-PK")}`);
                 DOM.safeText(dVal, `${pipelineMultiplier}x`);
                 DOM.safeText(statusText, "System optimized");
 
