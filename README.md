@@ -139,12 +139,12 @@ The site is deployed with GitHub Pages from the `main` branch. To use your own c
 
 ## Credits &amp; licenses
 
-- **Code and design:** [Jawad Iftikhar](https://www.jawadiftikhar.com), released under the MIT License.
+- **Code, design, imagery, and icons:** [Jawad Iftikhar](https://www.jawadiftikhar.com), released
+  under the MIT License for code. See [ASSET-LICENSES.md](ASSET-LICENSES.md) for the full asset
+  breakdown.
 - **Fonts:** [Inter](https://github.com/rsms/inter) and
   [Fraunces](https://github.com/undercasetype/Fraunces), both licensed under the SIL Open Font
   License. License text is included in `assets/fonts/`.
-- **Photography:** sourced from [Pexels](https://www.pexels.com/license/) and free to use.
-  Replace with your own licensed imagery as needed.
-- **Icons:** inline SVG, no icon library dependency.
+- **Icons:** original inline SVG and typographic marks, no icon library dependency.
 
 Content on this demo site (client names, testimonials, metrics) is fictional template copy.
