@@ -1794,10 +1794,11 @@
 
     .calc-result .price-val {
         font-family: var(--font-display);
-        font-size: clamp(40px, 6vw, 64px);
+        font-size: clamp(30px, 4.6vw, 54px);
         font-weight: 400;
         letter-spacing: -0.02em;
         line-height: 1;
+        font-variant-numeric: tabular-nums;
     }
 
     .calc-result .price-range {

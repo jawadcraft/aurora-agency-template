@@ -27,9 +27,7 @@
         if (!lenRange || !teamRange) return;
 
         const fmtPrice = (amount) =>
-            amount >= 1000000
-                ? `Rs ${(amount / 1000000).toFixed(1)}M`
-                : `Rs ${Math.round(amount / 1000)}k`;
+            `Rs ${Math.round(amount / 1000).toLocaleString("en-US")}K`;
 
         const recalc = ({ announceResult = false } = {}) => {
             const weeks = Number(lenRange.value);
