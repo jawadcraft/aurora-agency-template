@@ -6,7 +6,7 @@ A multipage, responsive agency website template built with **HTML, CSS, JavaScri
 No React, no Next.js, no TypeScript - just static files you can open, edit, and deploy anywhere.
 
 - **Live demo:** https://aurora-co.jawadiftikhar.com/
-- **Download / source:** https://github.com/jawadiftikhar-dev/aurora-agency-template
+- **Download / source:** https://github.com/jawadcraft/aurora-agency-template
 - **Author:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
 ## Want this made yours?
