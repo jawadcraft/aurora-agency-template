@@ -5,7 +5,8 @@
   "description": "Aurora & Co. - static multipage marketing site for a strategy, brand, and performance agency.",
   "scripts": {
     "build:css": "tailwindcss -i ./styles/tailwind.source.css -o ./styles/tailwind.css --minify",
-    "watch:css": "tailwindcss -i ./styles/tailwind.source.css -o ./styles/tailwind.css --watch"
+    "watch:css": "tailwindcss -i ./styles/tailwind.source.css -o ./styles/tailwind.css --watch",
+    "qa": "node scripts/qa.mjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.0",

@@ -7,3 +7,13 @@ npm-debug.log*
 # OS files
 .DS_Store
 Thumbs.db
+
+# --- standard ignores ---
+dist/
+out/
+.next/
+.env
+*.log
+.playwright-mcp/
+.git__nested_bak/
+*.tsbuildinfo

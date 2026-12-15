@@ -1,5 +1,8 @@
 # Aurora &amp; Co. - Free Agency Website Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/aurora-agency-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/aurora-agency-template).
+
 ![Aurora & Co. agency website template preview](assets/og-image.jpg)
 
 A multipage, responsive agency website template built with **HTML, CSS, JavaScript and Tailwind CSS**.
@@ -148,3 +151,11 @@ The site is deployed with GitHub Pages from the `main` branch. To use your own c
 - **Icons:** original inline SVG and typographic marks, no icon library dependency.
 
 Content on this demo site (client names, testimonials, metrics) is fictional template copy.
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of Aurora & Co. and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.
