@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/aurora-agency-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/aurora-agency-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/aurora.html](https://docs.jawadiftikhar.com/docs/aurora.html) - setup, customisation, deployment and connecting real data.
 
 ![Aurora & Co. agency website template preview](assets/og-image.jpg)
 
